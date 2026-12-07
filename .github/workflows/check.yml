@@ -1,0 +1,24 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: xcode-27
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Build the app and validate localizations
+        run: ./build.sh
+      - name: Test the formatter on a disk image
+        run: |
+          app_dir=$(mktemp -d)
+          ditto -x -k build/NTFS-Finder-macOS-arm64.zip "$app_dir"
+          python3 Scripts/test-disk-image.py "$app_dir/NTFS Finder.app"

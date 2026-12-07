@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>NTFS Finder</string>
+    <key>CFBundleExecutable</key>
+    <string>NTFSFinder</string>
+    <key>CFBundleIconFile</key>
+    <string>NTFSFinder</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.yokki-vans.ntfsfinder</string>
+    <key>CFBundleName</key>
+    <string>NTFS Finder</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSupportedPlatforms</key>
+    <array><string>MacOSX</string></array>
+    <key>DTPlatformName</key>
+    <string>macosx</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict><key>default</key><string>Format as NTFS…</string></dict>
+            <key>NSMessage</key><string>formatVolume</string>
+            <key>NSPortName</key><string>NTFS Finder</string>
+            <key>NSRequiredContext</key>
+            <dict><key>NSApplicationIdentifier</key><string>com.apple.finder</string></dict>
+            <key>NSSendFileTypes</key>
+            <array><string>public.volume</string></array>
+            <key>NSRestricted</key><true/>
+        </dict>
+    </array>
+    <key>LSMinimumSystemVersion</key>
+    <string>27.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>NTFS Finder uses access to removable volumes to verify write access on the volume you select.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>NTFS Finder</string>
+</dict>
+</plist>
