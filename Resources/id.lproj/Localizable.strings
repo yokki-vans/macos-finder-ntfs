@@ -38,8 +38,8 @@
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Pilih volume eksternal yang dipasang pada partisi Microsoft Basic Data atau Windows_NTFS.";
 "Select an external volume" = "Pilih volume eksternal";
 "Select one external volume." = "Pilih satu volume eksternal.";
-"TT NTFS Native is enabled" = "TT NTFS Asli diaktifkan";
-"TT NTFS Native is installed" = "TT NTFS Asli diinstal";
+"TT NTFS Native is enabled" = "TT NTFS Native diaktifkan";
+"TT NTFS Native is installed" = "TT NTFS Native diinstal";
 "The formatting helper is missing." = "Pembantu pemformatan tidak ada.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "Alat pemformatan gagal memvalidasi tanda tangan. Instal ulang Pencari NTFS.";
 "The new NTFS boot record could not be verified. The partition may have changed." = "Catatan boot NTFS baru tidak dapat diverifikasi. Partisinya mungkin telah berubah.";

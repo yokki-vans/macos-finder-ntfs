@@ -10,7 +10,7 @@
 "Done" = "Bitti";
 "Download driver" = "Sürücüyü indir";
 "Eject the drive in Finder before unplugging it." = "Fişini çıkarmadan önce sürücüyü Finder'dan çıkarın.";
-"Enable TT NTFS Native in System Settings" = "Sistem Ayarlarında TT NTFS Yerel'i etkinleştirin";
+"Enable TT NTFS Native in System Settings" = "Sistem Ayarlarında TT NTFS Native'i etkinleştirin";
 "Enter a name of up to 32 UTF-16 units without control characters." = "Kontrol karakterleri olmadan en fazla 32 UTF-16 biriminden oluşan bir ad girin.";
 "Erase and Format" = "Sil ve Formatla";
 "Erase the selected partition?" = "Seçilen bölüm silinsin mi?";
@@ -38,8 +38,8 @@
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Microsoft Temel Veri veya Windows_NTFS bölümünde takılı bir harici birim seçin.";
 "Select an external volume" = "Harici bir birim seçin";
 "Select one external volume." = "Bir harici birim seçin.";
-"TT NTFS Native is enabled" = "TT NTFS Yerel etkin";
-"TT NTFS Native is installed" = "TT NTFS Yerel yüklü";
+"TT NTFS Native is enabled" = "TT NTFS Native etkin";
+"TT NTFS Native is installed" = "TT NTFS Native yüklü";
 "The formatting helper is missing." = "Biçimlendirme yardımcısı eksik.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "Biçimlendirme araçları imza doğrulamasında başarısız oldu. NTFS Finder'ı yeniden yükleyin.";
 "The new NTFS boot record could not be verified. The partition may have changed." = "Yeni NTFS önyükleme kaydı doğrulanamadı. Bölüm değişmiş olabilir.";
@@ -54,7 +54,7 @@
 "Volume" = "Disk bölümü";
 "Volume actions" = "Birim eylemleri";
 "Working" = "Çalışıyor";
-"Writing to NTFS requires TT NTFS Native" = "NTFS'ye yazmak için TT NTFS Yerel gerekir";
+"Writing to NTFS requires TT NTFS Native" = "NTFS'ye yazmak için TT NTFS Native gerekir";
 "macOS could not start a Disk Arbitration session." = "macOS Disk Arbitrasyon oturumunu başlatamadı.";
 "macOS declined the operation." = "macOS işlemi reddetti.";
 "macOS did not provide an NTFS mount point." = "macOS bir NTFS bağlama noktası sağlamadı.";

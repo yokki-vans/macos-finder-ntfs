@@ -38,7 +38,7 @@
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Wybierz zamontowany wolumin zewnętrzny na partycji Microsoft Basic Data lub Windows_NTFS.";
 "Select an external volume" = "Wybierz wolumin zewnętrzny";
 "Select one external volume." = "Wybierz jeden wolumin zewnętrzny.";
-"TT NTFS Native is enabled" = "TT NTFS Natywny jest włączony";
+"TT NTFS Native is enabled" = "TT NTFS Native jest włączony";
 "TT NTFS Native is installed" = "Zainstalowano TT NTFS Native";
 "The formatting helper is missing." = "Brak pomocnika formatowania.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "Narzędzia formatujące nie sprawdziły poprawności podpisu. Zainstaluj ponownie Finder NTFS.";

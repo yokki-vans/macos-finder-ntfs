@@ -10,7 +10,7 @@
 "Done" = "완료";
 "Download driver" = "드라이버 다운로드";
 "Eject the drive in Finder before unplugging it." = "드라이브를 분리하기 전에 Finder에서 드라이브를 꺼내세요.";
-"Enable TT NTFS Native in System Settings" = "시스템 설정에서 TT NTFS 기본 활성화";
+"Enable TT NTFS Native in System Settings" = "시스템 설정에서 TT NTFS Native 활성화";
 "Enter a name of up to 32 UTF-16 units without control characters." = "제어 문자 없이 최대 32개의 UTF-16 단위 이름을 입력하세요.";
 "Erase and Format" = "삭제 및 포맷";
 "Erase the selected partition?" = "선택한 파티션을 삭제하시겠습니까?";
@@ -31,14 +31,14 @@
 "New volume name" = "새 볼륨 이름";
 "No NTFS volumes" = "NTFS 볼륨 없음";
 "Not mounted" = "마운트되지 않음";
-"Open in Finder" = "파인더에서 열기";
+"Open in Finder" = "Finder에서 열기";
 "Read and write verified" = "읽기 및 쓰기 확인됨";
 "Read-only" = "읽기 전용";
 "Remount" = "다시 마운트";
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Microsoft 기본 데이터 또는 Windows_NTFS 파티션에 탑재된 외부 볼륨을 선택합니다.";
 "Select an external volume" = "외부 볼륨을 선택하세요";
 "Select one external volume." = "하나의 외부 볼륨을 선택합니다.";
-"TT NTFS Native is enabled" = "TT NTFS 기본이 활성화되었습니다.";
+"TT NTFS Native is enabled" = "TT NTFS Native이 활성화되었습니다.";
 "TT NTFS Native is installed" = "TT NTFS 네이티브가 설치되었습니다.";
 "The formatting helper is missing." = "서식 지정 도우미가 없습니다.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "서식 도구가 서명 확인에 실패했습니다. NTFS Finder를 다시 설치하십시오.";

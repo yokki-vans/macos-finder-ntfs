@@ -10,7 +10,7 @@
 "Done" = "Feito";
 "Download driver" = "Baixar driver";
 "Eject the drive in Finder before unplugging it." = "Ejete a unidade no Finder antes de desconectá-la.";
-"Enable TT NTFS Native in System Settings" = "Ativar TT NTFS nativo nas configurações do sistema";
+"Enable TT NTFS Native in System Settings" = "Ativar TT NTFS Native nas configurações do sistema";
 "Enter a name of up to 32 UTF-16 units without control characters." = "Insira um nome de até 32 unidades UTF-16 sem caracteres de controle.";
 "Erase and Format" = "Apagar e formatar";
 "Erase the selected partition?" = "Apagar a partição selecionada?";
@@ -38,8 +38,8 @@
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Selecione um volume externo montado em uma partição Microsoft Basic Data ou Windows_NTFS.";
 "Select an external volume" = "Selecione um volume externo";
 "Select one external volume." = "Selecione um volume externo.";
-"TT NTFS Native is enabled" = "TT NTFS nativo está ativado";
-"TT NTFS Native is installed" = "TT NTFS nativo está instalado";
+"TT NTFS Native is enabled" = "TT NTFS Native está ativado";
+"TT NTFS Native is installed" = "TT NTFS Native está instalado";
 "The formatting helper is missing." = "O auxiliar de formatação está faltando.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "As ferramentas de formatação falharam na validação da assinatura. Reinstale o Localizador NTFS.";
 "The new NTFS boot record could not be verified. The partition may have changed." = "O novo registro de inicialização NTFS não pôde ser verificado. A partição pode ter mudado.";

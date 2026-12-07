@@ -10,7 +10,7 @@
 "Done" = "Hecho";
 "Download driver" = "Descargar controlador";
 "Eject the drive in Finder before unplugging it." = "Expulse la unidad en Finder antes de desconectarla.";
-"Enable TT NTFS Native in System Settings" = "Habilite TT NTFS nativo en la configuración del sistema";
+"Enable TT NTFS Native in System Settings" = "Habilite TT NTFS Native en la configuración del sistema";
 "Enter a name of up to 32 UTF-16 units without control characters." = "Ingrese un nombre de hasta 32 unidades UTF-16 sin caracteres de control.";
 "Erase and Format" = "Borrar y formatear";
 "Erase the selected partition?" = "¿Borrar la partición seleccionada?";
@@ -38,8 +38,8 @@
 "Select a mounted external volume on a Microsoft Basic Data or Windows_NTFS partition." = "Seleccione un volumen externo montado en una partición Microsoft Basic Data o Windows_NTFS.";
 "Select an external volume" = "Seleccionar un volumen externo";
 "Select one external volume." = "Seleccione un volumen externo.";
-"TT NTFS Native is enabled" = "TT NTFS Nativo está habilitado";
-"TT NTFS Native is installed" = "TT NTFS Nativo está instalado";
+"TT NTFS Native is enabled" = "TT NTFS Native está habilitado";
+"TT NTFS Native is installed" = "TT NTFS Native está instalado";
 "The formatting helper is missing." = "Falta el asistente de formato.";
 "The formatting tools failed signature validation. Reinstall NTFS Finder." = "Las herramientas de formato no superaron la validación de la firma. Reinstale el Buscador NTFS.";
 "The new NTFS boot record could not be verified. The partition may have changed." = "No se pudo verificar el nuevo registro de inicio NTFS. Es posible que la partición haya cambiado.";
@@ -54,7 +54,7 @@
 "Volume" = "Volumen";
 "Volume actions" = "Acciones de volumen";
 "Working" = "Trabajando";
-"Writing to NTFS requires TT NTFS Native" = "Escribir en NTFS requiere TT NTFS nativo";
+"Writing to NTFS requires TT NTFS Native" = "Escribir en NTFS requiere TT NTFS Native";
 "macOS could not start a Disk Arbitration session." = "macOS no pudo iniciar una sesión de arbitraje de disco.";
 "macOS declined the operation." = "macOS rechazó la operación.";
 "macOS did not provide an NTFS mount point." = "macOS no proporcionó un punto de montaje NTFS.";
