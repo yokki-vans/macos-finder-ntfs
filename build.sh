@@ -26,21 +26,34 @@ if [[ "$identity" != - ]]; then sign_options=(--options runtime --timestamp); fi
 sign() {
     /usr/bin/codesign --force --sign "$identity" "${sign_options[@]}" "$@"
 }
-code_hash() {
-    /usr/bin/codesign -d --verbose=4 "$1" 2>&1 | /usr/bin/awk -F= '/^CDHash=/{print $2}'
+requirement() {
+    if [[ "$identity" == - ]]; then
+        # Ad-hoc signatures have no signing identity. Pin the binary itself.
+        local hash
+        hash=$(/usr/bin/codesign -d --verbose=4 "$1" 2>&1 | /usr/bin/awk -F= '/^CDHash=/{print $2}')
+        [[ "$hash" =~ ^[0-9a-f]{40}$ ]]
+        printf 'cdhash H"%s"' "$hash"
+    else
+        # Xcode can re-sign nested executables on notarized export. A
+        # Developer ID requirement ties them to the same team and identifiers.
+        /usr/bin/codesign -d -r- "$1" 2>&1 | /usr/bin/sed -n 's/^designated => //p'
+    fi
 }
 
 sign --identifier com.yokki-vans.ntfsfinder.format-helper "$bundle/Contents/MacOS/NTFSFormatHelper"
 sign --identifier com.yokki-vans.ntfsfinder.mkntfs "$bundle/Contents/MacOS/mkntfs"
-helper_hash=$(code_hash "$bundle/Contents/MacOS/NTFSFormatHelper")
-mkntfs_hash=$(code_hash "$bundle/Contents/MacOS/mkntfs")
-[[ "$helper_hash" =~ ^[0-9a-f]{40}$ && "$mkntfs_hash" =~ ^[0-9a-f]{40}$ ]]
-cat > "$stage/Sources/HelperSignatures.swift" <<END
-enum HelperSignatures {
-    static let formatter = "$helper_hash"
-    static let mkntfs = "$mkntfs_hash"
-}
-END
+helper_requirement=$(requirement "$bundle/Contents/MacOS/NTFSFormatHelper")
+mkntfs_requirement=$(requirement "$bundle/Contents/MacOS/mkntfs")
+[[ -n "$helper_requirement" && -n "$mkntfs_requirement" ]]
+/usr/bin/codesign --verify --strict -R="$helper_requirement" "$bundle/Contents/MacOS/NTFSFormatHelper"
+/usr/bin/codesign --verify --strict -R="$mkntfs_requirement" "$bundle/Contents/MacOS/mkntfs"
+python3 - "$helper_requirement" "$mkntfs_requirement" > "$stage/Sources/HelperRequirements.swift" <<'PY'
+import json, sys
+print('enum HelperRequirements {')
+print('    static let formatter = ' + json.dumps(sys.argv[1]))
+print('    static let mkntfs = ' + json.dumps(sys.argv[2]))
+print('}')
+PY
 
 /usr/bin/xcrun --sdk macosx swiftc -swift-version 6 -O -warnings-as-errors \
     -target arm64-apple-macos27.0 \

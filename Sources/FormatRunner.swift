@@ -2,7 +2,7 @@ import Foundation
 
 enum FormatRunner {
     // Copy first, then verify and run from a root-owned directory. The GUI's
-    // signed executable pins both hashes, and the verified copies cannot be
+    // signed executable pins both signing requirements, and the verified copies cannot be
     // replaced by the invoking user between verification and execution.
     private static let privilegedScript = #"""
     set -eu
@@ -16,8 +16,8 @@ enum FormatRunner {
     trap 'exit 1' HUP INT TERM
     if ! /bin/cp -X "$1" "$stage/NTFSFormatHelper" ||
        ! /bin/cp -X "$2" "$stage/mkntfs" ||
-       ! /usr/bin/codesign --verify --strict -R="cdhash H\"$3\"" "$stage/NTFSFormatHelper" ||
-       ! /usr/bin/codesign --verify --strict -R="cdhash H\"$4\"" "$stage/mkntfs"; then
+       ! /usr/bin/codesign --verify --strict -R="$3" "$stage/NTFSFormatHelper" ||
+       ! /usr/bin/codesign --verify --strict -R="$4" "$stage/mkntfs"; then
         echo NTFS_FINDER_ERROR=integrity >&2
         exit 1
     fi
@@ -44,7 +44,7 @@ enum FormatRunner {
             end run
             """, privilegedScript, formatter.path,
                  formatter.deletingLastPathComponent().appending(path: "mkntfs").path,
-                 HelperSignatures.formatter, HelperSignatures.mkntfs] + arguments
+                 HelperRequirements.formatter, HelperRequirements.mkntfs] + arguments
         }
         process.standardOutput = output
         process.standardError = output
